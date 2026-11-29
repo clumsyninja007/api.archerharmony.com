@@ -6,11 +6,12 @@ on:
       - main
     paths:
       - 'TelegramBot/**'
+      - 'global.json'
       - '.github/workflows/deploy-telegrambot.yml'
   workflow_dispatch:
 
 env:
-  DOTNET_VERSION: '10.0.x'
+  DOTNET_VERSION: '11.0.x'
   PROJECT_PATH: 'TelegramBot/TelegramBot.csproj'
   PUBLISH_DIR: 'output'
 
